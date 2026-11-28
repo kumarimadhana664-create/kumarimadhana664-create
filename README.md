@@ -1,64 +1,93 @@
-# Hi, I'm Harini Rajendiran 👋
+# Harini Rajendiran
 
-### B.Tech Artificial Intelligence & Data Science Student | Aspiring AI Engineer
+**B.Tech Artificial Intelligence and Data Science Student | Aspiring AI Engineer**
 
-I'm a second-year B.Tech student in **Artificial Intelligence and Data Science** at **Sri Manakula Vinayagar Engineering College, Puducherry, India**.
+I am a second-year B.Tech student in Artificial Intelligence and Data Science at **Sri Manakula Vinayagar Engineering College, Puducherry, India**.
 
-I'm interested in building practical applications with AI, machine learning, and web technologies. I learn by experimenting, developing projects, taking part in technical communities, and collaborating on ideas. My project experience includes both individual and team-based work.
+I am interested in developing practical applications using artificial intelligence, machine learning, and web technologies. I enjoy learning new technologies, building projects, participating in technical communities, and collaborating with others. My project experience includes both individual and team-based work.
 
-## 🎓 Education
+## Education
 
-**B.Tech — Artificial Intelligence and Data Science**  
+**B.Tech in Artificial Intelligence and Data Science**  
 Sri Manakula Vinayagar Engineering College, Puducherry  
-Currently pursuing: Second Year
+Currently pursuing the second year.
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-- **Programming:** Python, JavaScript
-- **Web:** HTML, CSS, Tailwind CSS
-- **Backend:** Flask
-- **Database:** MySQL
-- **Machine Learning & Data:** scikit-learn, pandas, NumPy
-- **Tools:** Git, GitHub, VS Code
-- **AI tools and platforms:** Ollama; exploring AI application development and cloud technologies
+**Programming:** Python, JavaScript
 
-## 🚀 Featured Projects
+**Frontend Development:** HTML, CSS, Tailwind CSS
 
-| Project | What it does | Links |
-|---|---|---|
-| **TomatoFresh AI** | Machine-learning prototype that estimates tomato freshness from storage and quality parameters. | [Live demo](https://tomatofresh-ai-1.onrender.com) · [Repository](https://github.com/kumarimadhana664-create/TomatoFresh-AI) |
-| **BoardMind AI** | Multi-agent AI project that explores business questions through different executive perspectives. | [Repository](https://github.com/kumarimadhana664-create/BoardMind-AI) |
-| **Fashion.co** | Fashion storefront project with Flask backend, database-backed workflows, and web pages. | [Live demo](https://fashion-co.onrender.com) · [Repository](https://github.com/kumarimadhana664-create/my-website) |
-| **Developer Portfolio** | Personal portfolio website presenting my background and projects. | [Live demo](https://portfolio-6nvx.onrender.com) · [Repository](https://github.com/kumarimadhana664-create/Portfolio) |
-| **Kessel & Finch** | Responsive, editorial-style website concept for a specialty pour-over coffee bar. | [Live demo](https://kessel.onrender.com) · [Repository](https://github.com/kumarimadhana664-create/kessel) |
-| **Student AI Playbook** | Digital-product storefront project for a student-focused downloadable guide. | [Live demo](https://student-ai-playbook.vercel.app/) · [Repository](https://github.com/kumarimadhana664-create/student-ai-playbook) |
+**Backend Development:** Flask
 
-## 🎯 Areas of Interest
+**Database:** MySQL
 
-- Artificial Intelligence and Machine Learning
-- AI Engineering and AI-powered applications
-- Data Science
-- AI and semiconductor technologies
-- Cloud computing and deployment
+**Machine Learning and Data Analysis:** scikit-learn, pandas, NumPy
 
-## 🌱 Currently Growing
+**Development Tools:** Git, GitHub, Visual Studio Code
 
-- Strengthening Python and machine-learning fundamentals
-- Building and documenting end-to-end AI applications
-- Improving software development and collaboration practices
-- Learning about cloud platforms and AI technologies
+**AI Tools:** Ollama
 
-## 🤝 Collaboration
+## Projects
 
-I have experience with both individual and team-based projects and enjoy learning from other developers. I'm open to collaborating on beginner-friendly projects related to AI, machine learning, and web development.
+**TomatoFresh AI**
 
-## 🔗 Connect With Me
+A machine-learning prototype that estimates tomato freshness using storage conditions and quality parameters.
 
-- **LinkedIn:** [Harini Rajendiran](https://www.linkedin.com/in/harini-rajendiran-808896385/)
-- **Portfolio:** [portfolio-6nvx.onrender.com](https://portfolio-6nvx.onrender.com)
-- **GitHub:** [@kumarimadhana664-create](https://github.com/kumarimadhana664-create)
-- **Location:** Puducherry, India
+[Live Demo](https://tomatofresh-ai-1.onrender.com) | [Source Code](https://github.com/kumarimadhana664-create/TomatoFresh-AI)
+
+**BoardMind AI**
+
+A multi-agent AI project that explores business questions through different executive perspectives and combines insights into recommendations.
+
+[Source Code](https://github.com/kumarimadhana664-create/BoardMind-AI)
+
+**Fashion.co**
+
+A fashion storefront project built with a Flask backend and database-backed workflows.
+
+[Live Demo](https://fashion-co.onrender.com) | [Source Code](https://github.com/kumarimadhana664-create/my-website)
+
+**Developer Portfolio**
+
+My personal portfolio website, presenting my background and selected projects.
+
+[Live Demo](https://portfolio-6nvx.onrender.com) | [Source Code](https://github.com/kumarimadhana664-create/Portfolio)
+
+**Kessel & Finch**
+
+A responsive website concept for a specialty pour-over coffee bar.
+
+[Live Demo](https://kessel.onrender.com) | [Source Code](https://github.com/kumarimadhana664-create/kessel)
+
+**Student AI Playbook**
+
+A digital-product storefront project for a student-focused downloadable guide.
+
+[Live Demo](https://student-ai-playbook.vercel.app/) | [Source Code](https://github.com/kumarimadhana664-create/student-ai-playbook)
+
+## Areas of Interest
+
+Artificial Intelligence and Machine Learning, AI Engineering, AI-powered applications, Data Science, AI and semiconductor technologies, and Cloud Computing.
+
+## Currently Learning
+
+I am strengthening my Python and machine-learning fundamentals, learning to develop end-to-end AI applications, improving my software development practices, and exploring cloud technologies.
+
+## Project Experience
+
+I have worked on both individual and team-based projects. These experiences have helped me practise application development, explore technical concepts, and collaborate on project tasks.
+
+## Connect With Me
+
+**LinkedIn:** [Harini Rajendiran](https://www.linkedin.com/in/harini-rajendiran-808896385/)
+
+**Portfolio:** [portfolio-6nvx.onrender.com](https://portfolio-6nvx.onrender.com)
+
+**GitHub:** [kumarimadhana664-create](https://github.com/kumarimadhana664-create)
+
+**Location:** Puducherry, India
 
 ---
 
-*Learn continuously. Build thoughtfully. Improve every day.*
+I believe in continuous learning, practical development, and improving through every project.
