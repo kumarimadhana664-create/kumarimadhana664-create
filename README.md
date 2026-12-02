@@ -1,93 +1,134 @@
-# Harini Rajendiran
+<div align="center">
 
-**B.Tech Artificial Intelligence and Data Science Student | Aspiring AI Engineer**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=900&color=9B7BFF&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Harini+Rajendiran;B.Tech+Artificial+Intelligence+%26+Data+Science;Exploring+AI%2C+Machine+Learning+%26+GenAI;Building+Practical+AI-Powered+Solutions" alt="Harini Rajendiran — AI and Data Science student" />
 
-I am a second-year B.Tech student in Artificial Intelligence and Data Science at **Sri Manakula Vinayagar Engineering College, Puducherry, India**.
+<br/>
 
-I am interested in developing practical applications using artificial intelligence, machine learning, and web technologies. I enjoy learning new technologies, building projects, participating in technical communities, and collaborating with others. My project experience includes both individual and team-based work.
+<a href="https://github.com/kumarimadhana664-create">
+  <img src="https://img.shields.io/badge/GitHub-kumarimadhana664--create-181717?style=for-the-badge&logo=github" alt="GitHub profile"/>
+</a>
+<a href="https://www.linkedin.com/in/harini-rajendiran-808896385/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://portfolio-6nvx.onrender.com">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-6A5ACD?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
 
-## Education
-
-**B.Tech in Artificial Intelligence and Data Science**  
-Sri Manakula Vinayagar Engineering College, Puducherry  
-Currently pursuing the second year.
-
-## Technical Skills
-
-**Programming:** Python, JavaScript
-
-**Frontend Development:** HTML, CSS, Tailwind CSS
-
-**Backend Development:** Flask
-
-**Database:** MySQL
-
-**Machine Learning and Data Analysis:** scikit-learn, pandas, NumPy
-
-**Development Tools:** Git, GitHub, Visual Studio Code
-
-**AI Tools:** Ollama
-
-## Projects
-
-**TomatoFresh AI**
-
-A machine-learning prototype that estimates tomato freshness using storage conditions and quality parameters.
-
-[Live Demo](https://tomatofresh-ai-1.onrender.com) | [Source Code](https://github.com/kumarimadhana664-create/TomatoFresh-AI)
-
-**BoardMind AI**
-
-A multi-agent AI project that explores business questions through different executive perspectives and combines insights into recommendations.
-
-[Source Code](https://github.com/kumarimadhana664-create/BoardMind-AI)
-
-**Fashion.co**
-
-A fashion storefront project built with a Flask backend and database-backed workflows.
-
-[Live Demo](https://fashion-co.onrender.com) | [Source Code](https://github.com/kumarimadhana664-create/my-website)
-
-**Developer Portfolio**
-
-My personal portfolio website, presenting my background and selected projects.
-
-[Live Demo](https://portfolio-6nvx.onrender.com) | [Source Code](https://github.com/kumarimadhana664-create/Portfolio)
-
-**Kessel & Finch**
-
-A responsive website concept for a specialty pour-over coffee bar.
-
-[Live Demo](https://kessel.onrender.com) | [Source Code](https://github.com/kumarimadhana664-create/kessel)
-
-**Student AI Playbook**
-
-A digital-product storefront project for a student-focused downloadable guide.
-
-[Live Demo](https://student-ai-playbook.vercel.app/) | [Source Code](https://github.com/kumarimadhana664-create/student-ai-playbook)
-
-## Areas of Interest
-
-Artificial Intelligence and Machine Learning, AI Engineering, AI-powered applications, Data Science, AI and semiconductor technologies, and Cloud Computing.
-
-## Currently Learning
-
-I am strengthening my Python and machine-learning fundamentals, learning to develop end-to-end AI applications, improving my software development practices, and exploring cloud technologies.
-
-## Project Experience
-
-I have worked on both individual and team-based projects. These experiences have helped me practise application development, explore technical concepts, and collaborate on project tasks.
-
-## Connect With Me
-
-**LinkedIn:** [Harini Rajendiran](https://www.linkedin.com/in/harini-rajendiran-808896385/)
-
-**Portfolio:** [portfolio-6nvx.onrender.com](https://portfolio-6nvx.onrender.com)
-
-**GitHub:** [kumarimadhana664-create](https://github.com/kumarimadhana664-create)
-
-**Location:** Puducherry, India
+</div>
 
 ---
 
-I believe in continuous learning, practical development, and improving through every project.
+## About Me
+
+I'm Harini Rajendiran, a B.Tech Artificial Intelligence and Data Science student and independent developer. I'm focused on building practical software, exploring AI and machine learning, and turning ideas into useful digital solutions.
+
+---
+
+## Technology Stack
+
+<div align="center">
+
+### Programming
+<img src="https://skillicons.dev/icons?i=python,js" alt="Python and JavaScript"/>
+
+### Web Development
+<img src="https://skillicons.dev/icons?i=html,css,tailwind" alt="HTML, CSS and Tailwind CSS"/>
+
+### Backend, Database and Tools
+<img src="https://skillicons.dev/icons?i=flask,mysql,git,github,vscode" alt="Flask, MySQL, Git, GitHub and VS Code"/>
+
+</div>
+
+**Areas I'm exploring:** Artificial Intelligence · Machine Learning · Data Science · AI Engineering · Generative AI · API Integration · Cloud Computing
+
+---
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>TomatoFresh AI</h3>
+      <p>A machine-learning prototype that estimates tomato freshness using storage conditions and quality parameters.</p>
+      <a href="https://tomatofresh-ai-1.onrender.com">Live Demo</a> ·
+      <a href="https://github.com/kumarimadhana664-create/TomatoFresh-AI">Source Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>BoardMind AI</h3>
+      <p>A multi-agent AI project that explores business questions through different executive perspectives and combines insights into recommendations.</p>
+      <a href="https://github.com/kumarimadhana664-create/BoardMind-AI">Source Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Fashion.co</h3>
+      <p>A fashion storefront project built with a Flask backend and database-backed workflows.</p>
+      <a href="https://fashion-co.onrender.com">Live Demo</a> ·
+      <a href="https://github.com/kumarimadhana664-create/my-website">Source Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Developer Portfolio</h3>
+      <p>A personal portfolio website presenting my background and selected projects.</p>
+      <a href="https://portfolio-6nvx.onrender.com">Live Demo</a> ·
+      <a href="https://github.com/kumarimadhana664-create/Portfolio">Source Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Kessel & Finch</h3>
+      <p>A responsive website concept for a specialty pour-over coffee bar.</p>
+      <a href="https://kessel.onrender.com">Live Demo</a> ·
+      <a href="https://github.com/kumarimadhana664-create/kessel">Source Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Student AI Playbook</h3>
+      <p>A digital-product storefront project for a student-focused downloadable guide.</p>
+      <a href="https://student-ai-playbook.vercel.app/">Live Demo</a> ·
+      <a href="https://github.com/kumarimadhana664-create/student-ai-playbook">Source Code</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img width="75%" src="https://streak-stats.demolab.com?user=kumarimadhana664-create&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/kumarimadhana664-create/kumarimadhana664-create/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake"/>
+
+</div>
+
+---
+
+## Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/harini-rajendiran-808896385/">
+  <img src="https://img.shields.io/badge/LinkedIn-Harini%20Rajendiran-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn"/>
+</a>
+<a href="https://github.com/kumarimadhana664-create">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="Follow on GitHub"/>
+</a>
+<a href="https://portfolio-6nvx.onrender.com">
+  <img src="https://img.shields.io/badge/Portfolio-Explore-6A5ACD?style=for-the-badge&logo=googlechrome" alt="Explore portfolio"/>
+</a>
+
+<br/><br/>
+
+**Learn continuously · Build thoughtfully · Innovate responsibly**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:00B4D8&height=110&section=footer" alt="Decorative footer"/>
+
+</div>
