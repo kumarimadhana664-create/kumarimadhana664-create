@@ -50,14 +50,17 @@ My work spans **multi-agent AI systems, machine learning, computer vision and fu
 <img src="https://skillicons.dev/icons?i=flask,mysql,git,github,vscode,docker" alt="Flask, MySQL, Git, GitHub, VS Code and Docker"/>
 
 ### AI / ML and Data
-<img src="https://skillicons.dev/icons?i=tensorflow,pandas,numpy,jupyter" alt="TensorFlow, Pandas, NumPy and Jupyter"/>
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pandas,numpy,jupyter" alt="TensorFlow, scikit-learn, Pandas, NumPy and Jupyter"/>
+
 <br/>
+
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn"/>
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
 <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
 
-**Programming:** Python, JavaScript · **Frontend:** HTML5, CSS3, Tailwind CSS · **Backend:** Flask · **Database:** MySQL, SQL, SQLite · **AI & Data:** scikit-learn, Pandas, NumPy, TensorFlow, Keras, Ollama · **Tools:** Git, GitHub, VS Code, Jupyter, Docker
+**Programming:** Python, JavaScript · **Frontend:** HTML5, CSS3, Tailwind CSS · **Backend:** Flask, FastAPI · **Database:** MySQL, SQL, SQLite · **AI & Data:** TensorFlow, Keras, scikit-learn, Pandas, NumPy, Ollama, LangGraph · **Tools:** Git, GitHub, VS Code, Jupyter, Docker
 
 </div>
 
@@ -90,13 +93,19 @@ My work spans **multi-agent AI systems, machine learning, computer vision and fu
       <a href="https://github.com/kumarimadhana664-create/TomatoFresh-AI">Source Code</a>
     </td>
     <td width="50%" valign="top">
+      <h3>AI-ML Workspace</h3>
+      <p>C4.5 Decision Tree classification implemented from scratch in Python — Entropy, Information Gain, Split Information and Gain Ratio — trained on the Play Tennis dataset to predict outcomes and identify the best splitting attribute.</p>
+      <p><strong>Python · Pandas · NumPy · Jupyter</strong></p>
+      <a href="https://github.com/kumarimadhana664-create/AI-ML-Workspace">Source Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>Fashion-MNIST Computer Vision Lab</h3>
       <p>TensorFlow/Keras Sequential network (Flatten → Dense, ReLU/softmax, Adam) trained and evaluated on Fashion-MNIST in Jupyter — deep-learning coursework foundation.</p>
       <p><strong>TensorFlow · Keras · Jupyter</strong></p>
       <a href="https://github.com/kumarimadhana664-create/Portfolio">Source Code</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Fashion.co</h3>
       <p>Editorial fashion storefront with Flask + MySQL backend, hashed-password accounts, and contact &amp; newsletter workflows.</p>
@@ -104,14 +113,14 @@ My work spans **multi-agent AI systems, machine learning, computer vision and fu
       <a href="https://fashion-co.onrender.com">Live Demo</a> ·
       <a href="https://github.com/kumarimadhana664-create/my-website">Source Code</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Math Debugging Challenge</h3>
       <p>Online coding-competition platform (25 questions, 43 marks) running student code inside disposable Docker sandboxes, with a private staff dashboard.</p>
       <p><strong>Flask · SQLite · Docker</strong></p>
       <a href="https://github.com/kumarimadhana664-create/math-debugging-challenge">Source Code</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Student AI Playbook</h3>
       <p>Digital eBook storefront with preview, checkout flow, token-based downloads and an owner admin panel. Deployed on Vercel.</p>
@@ -119,12 +128,21 @@ My work spans **multi-agent AI systems, machine learning, computer vision and fu
       <a href="https://student-ai-playbook.vercel.app/">Live Demo</a> ·
       <a href="https://github.com/kumarimadhana664-create/student-ai-playbook">Source Code</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Kessel &amp; Finch</h3>
       <p>Responsive editorial-style website concept for a specialty pour-over coffee bar.</p>
       <p><strong>HTML · CSS · JavaScript</strong></p>
       <a href="https://kessel.onrender.com">Live Demo</a> ·
       <a href="https://github.com/kumarimadhana664-create/kessel">Source Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Developer Portfolio</h3>
+      <p>A 3D animated portfolio website presenting my background and selected projects, built with HTML, CSS and JavaScript and deployed live.</p>
+      <p><strong>HTML · CSS · JavaScript</strong></p>
+      <a href="https://portfolio-6nvx.onrender.com">Live Demo</a> ·
+      <a href="https://github.com/kumarimadhana664-create/Portfolio">Source Code</a>
     </td>
   </tr>
 </table>
@@ -135,11 +153,13 @@ My work spans **multi-agent AI systems, machine learning, computer vision and fu
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kumarimadhana664-create&show_icons=true&show_owner=true&theme=transparent&title_color=9B7BFF&text_color=E9D5FF&icon_color=FFAA3C&border_color=6A5ACD&bg_color=0D0221&cache_seconds=86400" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarimadhana664-create&layout=compact&theme=transparent&title_color=9B7BFF&text_color=E9D5FF&border_color=6A5ACD&bg_color=0D0221&cache_seconds=86400" alt="Top languages"/>
-
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kumarimadhana664-create&theme=transparent" alt="Profile details"/>
 <br/>
-
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kumarimadhana664-create&theme=transparent" alt="GitHub stats"/>
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kumarimadhana664-create&theme=transparent" alt="Repos per language"/>
+<br/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kumarimadhana664-create&theme=transparent&utcOffset=5.5" alt="Productive time"/>
+<br/>
 <img width="75%" src="https://streak-stats.demolab.com?user=kumarimadhana664-create&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
